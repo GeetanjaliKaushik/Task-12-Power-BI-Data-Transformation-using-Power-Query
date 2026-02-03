@@ -1,0 +1,40 @@
+Dataset Preparation & Transformation Process:
+
+1) Imported the dataset into Power BI Desktop and opened it in Power Query Editor for data cleaning and transformation.
+
+2) Observed that the entire dataset was loaded into a single column due to tab-separated values, which prevented normal column-level operations.
+
+3) Resolved this issue by splitting the column using the Tab delimiter, which separated the data into proper individual columns.
+
+4) Used “First Row as Headers” to correctly assign column names after splitting.
+
+5) Removed unnecessary and redundant columns to reduce data size and improve model performance.
+
+6) Renamed column headers to make them clear, readable, and business-friendly.
+
+7) Identified and handled missing values:
+
+8) Replaced null values in text columns with “Unknown”
+
+9) Replaced null values in numeric columns with 0 or suitable values
+
+10) Corrected data types for each column:
+
+    Numeric fields (Age, Monthly Income, Years at Company) set as Whole Number
+
+    Categorical fields (Department, Gender, Job Role) set as Text
+
+    Created conditional columns for better business understanding:
+
+    Age Group column (Young, Adult, Senior)
+
+    Salary Band column (Low, Medium, High)
+
+11) Verified all transformation steps using Applied Steps to ensure data accuracy.
+
+12) Applied all changes and loaded the cleaned data into the Power BI data model.
+
+13) Used the transformed dataset to build visuals and generate meaningful insights.
+
+conclusion:
+These transformations helped convert raw data into a clean and analysis-ready dataset suitable for visualization and reporting.
